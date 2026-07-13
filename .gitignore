@@ -1,0 +1,15 @@
+node_modules/
+.env
+
+# Local data written by the storage drivers and the slash sync cache.
+data/*.json
+data/*.txt
+data/*.tmp
+data/*.edb
+data/*.fusion
+data/*.spectra
+data/*.spectra.idx
+data/*.sqlite
+data/*.sqlite-wal
+data/*.sqlite-shm
+data/.slash-cache
